@@ -1,114 +1,121 @@
-
 # ⚡ AI Energy Consumption Prediction
 
-### Machine Learning-Based Household Energy Forecasting
+### Smart Energy Monitoring Using Machine Learning
 
-A Machine Learning project that predicts household energy consumption using historical electricity usage, temperature and time-related features.
+An interactive Machine Learning project that predicts energy consumption based on time, temperature, and previous energy usage. It also estimates electricity costs and displays a visual comparison through an interactive Gradio dashboard.
 
-## 📸 Screenshots
+## 🌐 Live Demo
 
-<!-- Add your actual project screenshots here -->
+🚀 **Try the application here:**
 
-## 🚀 What It Does
+[AI Energy Consumption Prediction – Live Dashboard](https://0afc29a884ac02453c.gradio.live/)
 
-This project analyzes energy consumption patterns and predicts future household electricity usage using Machine Learning.
+## 📸 Dashboard Preview
 
-Key features:
-- Energy consumption analysis and visualization
-- Temperature-based consumption analysis
-- Time-based feature engineering
-- Household energy consumption prediction
-- Electricity cost estimation
-- Interactive prediction interface
+<img width="1775" height="836" alt="image" src="https://github.com/user-attachments/assets/1de45094-06e9-45de-99a5-91b63db6ad91" />
 
-## ⚙️ How It Works
 
-Dataset → Data Preprocessing → Exploratory Data Analysis
-→ Feature Engineering → Model Training → Model Evaluation
-→ Energy Consumption Prediction
+## 🚀 Features
 
-1. **Dataset:** Energy consumption dataset.
-2. **Preprocessing:** Data cleaning and preparation.
-3. **Feature Engineering:** Time-related and historical usage features.
-4. **Models:** Linear Regression and Gradient Boosting Regressor.
-5. **Evaluation:** MAE and RMSE.
-6. **Prediction:** Interactive prediction using Gradio.
+- Energy consumption prediction using Machine Learning.
+- Interactive Gradio dashboard.
+- Temperature-based consumption analysis.
+- Previous energy usage inputs.
+- Estimated electricity cost in Indian Rupees (₹).
+- Energy usage comparison chart.
+- Automatic day-of-week calculation.
 
-## 📊 Model Results
+## 📊 Input Parameters
 
-| Model | MAE | RMSE |
-|---|---|---|
-| Linear Regression | Add actual result | Add actual result |
-| Gradient Boosting | Add actual result | Add actual result |
+| Parameter | Description |
+|---|---|
+| Hour of Day | Selected hour (0–23) |
+| Day | Day of the month |
+| Month | Selected month |
+| Year | Selected year |
+| Temperature | Temperature in Celsius |
+| Previous Usage | Previous energy consumption |
+| Usage 2 Intervals Ago | Earlier energy consumption |
+| Usage 3 Intervals Ago | Earlier energy consumption |
 
-## 🛠️ Tech Stack
+## 📈 Outputs
+
+- Predicted Energy Consumption (kWh)
+- Estimated Electricity Cost (₹)
+- Day of the Week
+- Energy Consumption Comparison Chart
+
+**Electricity Cost = Predicted Energy × ₹8**
+
+## 🛠️ Technologies Used
 
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Joblib
 - Gradio
-- Google Colab
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Random Forest Regressor
+- Machine Learning
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
 AI-Energy-Consumption-Prediction/
 │
 ├── energy_prediction.ipynb
+├── app.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
 │
 ├── dataset/
-│   └── README.md
 │
 └── screenshots/
-    └── README.md
+    └── dashboard.png
 ```
 
-## 💻 Run Locally
+## ⚙️ Installation and Setup
 
-1. Clone the repository:
+**1. Clone the repository**
 
 ```bash
-git clone https://github.com/Gurbaaz18/AI-Energy-Consumption-Prediction.git
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-2. Open the project folder:
+**2. Open the project folder**
 
 ```bash
 cd AI-Energy-Consumption-Prediction
 ```
 
-3. Install dependencies:
+**3. Install the required libraries**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Open the notebook using Jupyter or Google Colab.
+**4. Run the application**
 
-5. Upload or configure the dataset and run the notebook cells.
+```bash
+python app.py
+```
 
-## ⚠️ Limitations
+**5. Open the local Gradio URL** displayed in the terminal.
 
-- Predictions depend on the dataset used for training.
-- Results may vary with different household consumption patterns.
-- The model is intended as a demonstration and not a replacement for real-time smart meter forecasting.
+To generate a public sharing link, use:
 
-## 🔮 Future Improvements
+```python
+demo.launch(share=True)
+```
 
-- Develop a dedicated Streamlit dashboard.
-- Integrate real-time energy consumption data.
-- Improve prediction performance.
-- Add personalized energy-saving recommendations.
+## 🎯 Project Objective
 
-## 👨‍💻 Author
+The main objective of this project is to demonstrate how Machine Learning can be used for energy consumption prediction and smart energy monitoring. It provides an interactive way to understand electricity usage and estimate energy costs.
 
-**Gurbaaz Singh**
+## Team
 
-GitHub: [Gurbaaz18](https://github.com/Gurbaaz18)
+Group project, AI Applications, Semester 1, Chandigarh University.
+
+---
+
+⭐ If you find this project interesting, consider giving this repository a star!
